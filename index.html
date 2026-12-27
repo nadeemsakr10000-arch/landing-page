@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أكاديمية إبداع - كورس التصميم الجرافيكي</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family:'Cairo', sans-serif; }
+  body { background:#f8fafc; color:#1e293b; line-height:1.7; }
+  
+  /* Navbar */
+  nav { display:flex; justify-content:space-between; align-items:center; padding:18px 6%; background:#fff; box-shadow:0 2px 10px rgba(0,0,0,0.04); position:sticky; top:0; z-index:100; }
+  .logo { font-weight:800; font-size:22px; color:#4f46e5; }
+  .nav-btn { background:#4f46e5; color:#fff; padding:8px 18px; border-radius:8px; text-decoration:none; font-size:14px; font-weight:600; }
+
+  /* Hero */
+  .hero { padding:60px 6%; text-align:center; background:linear-gradient(135deg,#eef2ff,#fdf4ff); }
+  .badge { display:inline-block; background:#e0e7ff; color:#4338ca; padding:6px 14px; border-radius:50px; font-size:13px; font-weight:600; margin-bottom:16px; }
+  .hero h1 { font-size:34px; font-weight:800; margin-bottom:14px; color:#0f172a; }
+  .hero p { font-size:16px; color:#475569; max-width:600px; margin:0 auto 24px; }
+  .cta-btn { display:inline-block; background:#4f46e5; color:#fff; padding:14px 32px; border-radius:12px; text-decoration:none; font-weight:700; font-size:16px; box-shadow:0 8px 20px rgba(79,70,229,0.3); }
+
+  /* Stats */
+  .stats { display:flex; justify-content:center; gap:30px; padding:30px 6%; background:#fff; border-bottom:1px solid #e2e8f0; flex-wrap:wrap; }
+  .stat h3 { color:#4f46e5; font-size:24px; }
+  .stat p { font-size:13px; color:#64748b; }
+
+  /* Features */
+  .section { padding:50px 6%; text-align:center; }
+  .section h2 { font-size:26px; font-weight:800; margin-bottom:30px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; }
+  .card { background:#fff; padding:24px; border-radius:16px; box-shadow:0 4px 15px rgba(0,0,0,0.04); border:1px solid #f1f5f9; }
+  .icon { font-size:32px; margin-bottom:10px; }
+  .card h3 { font-size:18px; margin-bottom:8px; }
+  .card p { font-size:14px; color:#64748b; }
+
+  /* Testimonials */
+  .testimonials { background:#f1f5f9; }
+  .test-card { background:#fff; padding:20px; border-radius:14px; text-align:right; }
+  .test-card p { font-size:14px; color:#334155; margin-bottom:12px; }
+  .test-user { font-weight:700; font-size:14px; color:#4f46e5; }
+
+  /* Offer Box */
+  .offer { background:#4f46e5; color:#fff; text-align:center; padding:50px 6%; border-radius:24px; margin:30px 6%; }
+  .offer h2 { font-size:28px; margin-bottom:10px; }
+  .offer p { font-size:16px; margin-bottom:20px; opacity:0.9; }
+  .offer .price { font-size:32px; font-weight:800; margin-bottom:16px; }
+  .whatsapp-btn { display:inline-block; background:#25d366; color:#fff; padding:14px 30px; border-radius:12px; text-decoration:none; font-weight:700; }
+
+  footer { text-align:center; padding:24px; font-size:13px; color:#64748b; }
+</style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">أكاديمية إبداع</div>
+    <a href="#offer" class="nav-btn">احجز الآن</a>
+  </nav>
+
+  <section class="hero">
+    <div class="badge">🔥 الدفعة الجديدة تبدأ قريبًا</div>
+    <h1>احترف التصميم الجرافيكي من الصفر خلال 30 يومًا</h1>
+    <p>كورس عربي عملي بالكامل، تتعلم فيه التصميم خطوة بخطوة مع تطبيق عملي ومتابعة شخصية لتنفيذ أول مشروع لك.</p>
+    <a href="#offer" class="cta-btn">اشترك الآن وابدأ رحلتك</a>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><h3>+1200</h3><p>طالب مشترك</p></div>
+    <div class="stat"><h3>4.9/5</h3><p>تقييم الطلاب</p></div>
+    <div class="stat"><h3>30 يوم</h3><p>مدة الكورس</p></div>
+  </section>
+
+  <section class="section">
+    <h2>ليه تشترك في الكورس؟</h2>
+    <div class="grid">
+      <div class="card"><div class="icon">🎨</div><h3>تطبيق عملي</h3><p>مش مجرد مشاهدة، هتنفذ مشاريع حقيقية وتضيفها لمعرض أعمالك.</p></div>
+      <div class="card"><div class="icon">👨‍🏫</div><h3>متابعة مباشرة</h3><p>جروبات خاصة ومتابعة شخصية لكل طالب للإجابة على الأسئلة.</p></div>
+      <div class="card"><div class="icon">💼</div><h3>دعم للعمل الحر</h3><p>هتعرف إزاي تبدأ تشتغل فريلانس وتجيب أول عميل لك.</p></div>
+      <div class="card"><div class="icon">📜</div><h3>شهادة إتمام</h3><p>شهادة معتمدة من الأكاديمية بعد إكمال المشروع النهائي.</p></div>
+    </div>
+  </section>
+
+  <section class="section testimonials">
+    <h2>ماذا قال الطلاب؟</h2>
+    <div class="grid">
+      <div class="test-card"><p>"الكورس غير حياتي فعلًا، بدأت أصمم بوسترات لمحلات قريبة مني وربحت أول 50 دولار."</p><div class="test-user">— محمد أحمد</div></div>
+      <div class="test-card"><p>"الشرح بسيط جدًا والمتابعة ممتازة، أنصح أي مبتدئ يبدأ من هنا."</p><div class="test-user">— سارة محمود</div></div>
+      <div class="test-card"><p>"أفضل استثمار عملته في نفسي هذا العام، المحتوى منظم وعملي."</p><div class="test-user">— كريم علي</div></div>
+    </div>
+  </section>
+
+  <section id="offer" class="offer">
+    <h2>عرض الاشتراك في الدفعة القادمة</h2>
+    <p>خصم 40% لأول 20 مشترك فقط</p>
+    <div class="price">499 جنيهًا بدلًا من 850</div>
+    <a href="https://wa.me/201000000000" class="whatsapp-btn">احجز مقعدك عبر واتساب</a>
+  </section>
+
+  <footer>
+    © 2026 أكاديمية إبداع — جميع الحقوق محفوظة.
+  </footer>
+</body>
+</html>
